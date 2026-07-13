@@ -1,0 +1,25 @@
+{
+  "name": "pi-notification-sound",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A pi extension that plays the Minimal Tap sound when the agent finishes working.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "notification",
+    "sound"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ]
+  }
+}
